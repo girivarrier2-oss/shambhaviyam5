@@ -1,4 +1,4 @@
-const CACHE = 'shambhaviyam-pwa-v8-skanda-20261226', PREFIX='shambhaviyam-pwa-';
+const CACHE = 'shambhaviyam-pwa-v9-print-20261226', PREFIX='shambhaviyam-pwa-';
 const ROOT=new URL('./',self.location.href).href;
 const FILES=['./','./index.html','./manifest.webmanifest','./icon-192.png','./icon-512.png'].map(x=>new URL(x,ROOT).href);
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(FILES))));
